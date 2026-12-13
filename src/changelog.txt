@@ -1,8 +1,11 @@
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.9
 Date: 2026-07-22
-  Bugfixes:
-    - Ported to 2.1
+  Changes:
+    - Update to 2.1. Thanks Lord_Curdin.
+  Translation:
+    - Add de locale. Thanks biber-foss.
+    - Add ru locale. Thanks CircuitMechanic.
 ---------------------------------------------------------------------------------------------------
 Version: 0.2.8
 Date: 2025-11-14
